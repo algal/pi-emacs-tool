@@ -1,0 +1,10 @@
+{
+  "emacsclientPath": "emacsclient",
+  "socketName": "server",
+  "timeoutSeconds": 5,
+  "maxReadChars": 24000,
+  "allowOpenOutsideWorkspace": false,
+  "allowedRoots": [
+    "/home/algal/gits"
+  ]
+}
